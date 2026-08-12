@@ -16,6 +16,11 @@ share a filesystem, so they can run on completely different hosts.
 The bot creates its tables automatically on first run — no separate
 migration step.
 
+`DISCORD_TOKEN`, `CLIENT_ID`, and `DATABASE_URL` are required — the bot
+exits immediately on startup if any of them are missing. When deploying
+to a hosting platform such as Railway, set these three as environment
+variables in the service settings instead of committing a `.env` file.
+
 ## Getting a free Postgres database (Supabase)
 
 1. Create a project at supabase.com (free tier, no card required).
